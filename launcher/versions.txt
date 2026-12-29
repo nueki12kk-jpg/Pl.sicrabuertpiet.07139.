@@ -1,0 +1,10 @@
+# Um bloco por versao: link https (Mediafire ou direto) + sha256. Troque os COLE_AQUI.
+# O 1.8.9 continua no download.txt.
+
+[1.12.2]
+COLE_AQUI_O_LINK_DE_MoonLight-Client-1.12.2.jar
+sha256: c11768c771bfbb1b60dae6cf59b6ddae6f8a92bf7462e187d0f90cb97d72b971
+
+[fabric]
+COLE_AQUI_O_LINK_DE_moonlight-fabric-multi.jar
+sha256: ea82e7c1c4aab90f3fbf7ca6433bc14494a09b9b75fe0172e620b7d80fd6a266
