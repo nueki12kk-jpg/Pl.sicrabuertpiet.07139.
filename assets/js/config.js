@@ -4,10 +4,14 @@ const MOONLIGHT_CONFIG = {
     dataBranch: "main",
     // Links da pagina de download (download.html). Troque pelos links reais (https://...).
     // Enquanto o valor nao for um link http(s), o botao aparece desativado como "EM BREVE".
+    // Suba os arquivos 1.1.1 e cole os links. Vazio = botao "EM BREVE".
     downloads: {
-        windowsX64: "https://www.mediafire.com/file/jrk49416oa9ivkf/MoonLight-Launcher-Setup-1.0.0-wx64.exe/file",
-        windowsX86: "https://www.mediafire.com/file/xuxg1m7vbrium34/MoonLight-Launcher-Setup-1.0.0.exe/file",
-        jarInstaller: "https://www.mediafire.com/file/5rqoens5zsn4acx/client-1.8.9.jar/file/"
+        windowsX64: "",
+        windowsX86: "",
+        macArm64: "",
+        macX64: "",
+        linuxX64: "",
+        jarInstaller: ""
     },
     get cdnBase() {
         return `https://cdn.jsdelivr.net/gh/${this.dataOwner}/${this.dataRepo}@${this.dataBranch}/players/`;
